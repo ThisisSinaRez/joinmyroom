@@ -119300,7 +119300,7 @@ q.P$=$.aD()
 q.a3$=0}p.aM()},
 gXg(){var s=this.c
 s.toString
-return A.a8(["language",A.bA(s).gb2(),"platform","web","app_version","0.1.0+2"],t.N,t.X)},
+return A.a8(["language",A.bA(s).gb2(),"platform","web","app_version","0.1.0+3"],t.N,t.X)},
 vq(){var s=0,r=A.u(t.H),q,p=2,o=[],n=[],m=this,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1
 var $async$vq=A.p(function(a2,a3){if(a2===1){o.push(a3)
 s=p}for(;;)switch(s){case 0:if(!m.gWG()){s=1
@@ -119606,7 +119606,7 @@ $1(a){var s=this.a.a
 return new A.qm(s.c,s.e,!0,null)},
 $S:692}
 A.aLM.prototype={
-$0(){return v.G.window.open("https://thisissinarez.github.io/joinmyroom/rrr.apk","_blank")},
+$0(){return v.G.window.open("https://thisissinarez.github.io/joinmyroom/cspotter.apk","_blank")},
 $S:0}
 A.aLN.prototype={
 $0(){return this.a.yq(A.b9B(),!0)},
